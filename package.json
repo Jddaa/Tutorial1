@@ -1,0 +1,25 @@
+{
+  "name": "tutorial-1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "build": "tsc --build tsconfig.json",
+    "build:watch": "tsc --build tsconfig.json --watch",
+    "test": "jest --coverage",
+    "lint": "eslint ./src --ext .ts"
+  },
+  "keywords": [],
+  "author": "Juan David Mendoza Gaspar",
+  "license": "LGPL",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "jest": "^30.0.5",
+    "ts-jest": "^29.4.1",
+    "typescript": "^5.3.3"
+  }
+}
